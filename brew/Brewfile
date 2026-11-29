@@ -45,7 +45,7 @@ brew "uv"
 
 # Cloud CLIs
 brew "awscli"
-brew "azure-cli"
+cask "azure-cli"
 cask "gcloud-cli"
 brew "oci-cli"
 
