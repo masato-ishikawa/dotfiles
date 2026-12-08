@@ -2,4 +2,9 @@
 command = /opt/homebrew/bin/zellij options --session-name main --attach-to-session true --default-shell /opt/homebrew/bin/fish
 
 # Font
+font-family = Hack Nerd Font Mono
 font-size = 16
+
+# Terminal
+term = xterm-256color
+theme = Nord
