@@ -37,7 +37,7 @@ brew bundle install --file=brew/Brewfile
 共通パッケージを適用した後、追加パッケージをインストールする。
 
 ```sh
-brew bundle install --file=brew/home/Brewfile
+brew bundle install --file=brew/optional/Brewfile
 ```
 
 ## nix-darwin

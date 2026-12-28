@@ -58,6 +58,7 @@ cask "ghostty"
 cask "rectangle"
 cask "obsidian"
 cask "visual-studio-code"
+cask "codex"
 
 # Visual Studio Code extensions
 vscode "DavidAnson.vscode-markdownlint"
