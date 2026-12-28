@@ -110,3 +110,7 @@ Ghostty
 └── Zellij: mainセッション
     └── Fish
 ```
+
+## Kubernetes
+
+ローカル Kubernetes（Podman + kind）のセットアップは [kubernetes/README.md](kubernetes/README.md) を参照。
